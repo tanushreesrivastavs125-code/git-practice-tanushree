@@ -1,0 +1,3 @@
+Name: Tanushree
+Favorite Programming Language: Pythone
+What I learned: How to push code to GitHub using remote repositories
